@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-092806-D396-ThompsonQuasiIsometricIntegers",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "3aeed63defaee47bcda3c37059c654ddfc421e5046040e3e282f65e6aca71e37",
+      "source": {
+        "revision": "972cd1fdb9f0d717ac0f3e82c1f42c1c0f0373b2",
+        "path": "README.md",
+        "sha256": "3e9cef220a421d79cb26410c5299c34e40dcf52a69174844594b9422999a65f4",
+        "authors": [
+          "M. Bridson"
+        ],
+        "locator": "Kourovka Notebook Problem 21.145, line 1, statement.text, version 1, part (a)",
+        "prior_credit": "M. Bridson posed this question, recorded by M. C. B. Zaremsky in the Kourovka Notebook. Yuya Kodama obtained a quasi-retraction onto the product with an infinite cyclic group in Corollary 3.8."
+      },
+      "reading": {
+        "en": {
+          "statement": "Is Thompson's group $F$ quasi-isometric to $F\\times\\mathbb{Z}$ with the word metrics of finite generating sets?",
+          "title": "Is Thompson’s group F quasi-isometric to its product with the integers?",
+          "value": "An answer would decide whether taking the direct product with an infinite cyclic group preserves the large-scale geometry of F."
+        },
+        "zh": {
+          "statement": "对有限生成集诱导的词距离，Thompson 群 $F$ 与 $F\\times\\mathbb{Z}$ 是否拟等距？",
+          "title": "Thompson 群 F 与它和无限循环群的直积是否拟等距？",
+          "value": "答案将判明与无限循环群作直积是否保持 F 的大尺度几何。"
+        }
+      }
+    }
+  }
 }
